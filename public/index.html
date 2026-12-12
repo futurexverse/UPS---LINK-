@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UPS | Delivering what matters</title>
+  <meta name="description" content="A UPS-inspired delivery experience: track shipments, explore logistics solutions and manage deliveries in one place.">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/main.css">
+  <link rel="stylesheet" href="/css/pages.css">
+</head>
+<body data-page="home">
+  <!-- include:header -->
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <span class="hero__eyebrow">The logistics network behind your day</span>
+          <h1 class="hero__title">From first mile to front door, <em>delivered.</em></h1>
+          <p class="hero__lead">
+            One account for every shipment. Track packages in real time, explore logistics
+            solutions and keep every delivery moving — all in one place.
+          </p>
+
+          <div class="hero__proof">
+            <div class="proof">
+              <span class="proof__value">220+</span>
+              <span class="proof__label">Countries &amp; territories</span>
+            </div>
+            <div class="proof">
+              <span class="proof__value">24M+</span>
+              <span class="proof__label">Packages a day</span>
+            </div>
+            <div class="proof">
+              <span class="proof__value">99.2%</span>
+              <span class="proof__label">On-time delivery</span>
+            </div>
+          </div>
+
+          <div class="track-card" id="track-widget">
+            <div class="track-card__head">
+              <h2>Track your package</h2>
+              <p>See exactly where your delivery is, right now.</p>
+            </div>
+
+            <div class="track-tabs" role="tablist" aria-label="Tracking options">
+              <button class="track-tab" type="button" role="tab" id="tab-number" aria-selected="true" aria-controls="track-panel" data-track-tab="number">Tracking number</button>
+              <button class="track-tab" type="button" role="tab" id="tab-reference" aria-selected="false" aria-controls="track-panel" data-track-tab="reference" tabindex="-1">Reference</button>
+              <button class="track-tab" type="button" role="tab" id="tab-pod" aria-selected="false" aria-controls="track-panel" data-track-tab="pod" tabindex="-1">Proof of delivery</button>
+            </div>
+
+            <form class="track-form" id="track-panel" role="tabpanel" aria-labelledby="tab-number" data-track-form novalidate>
+              <div class="track-input">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+                <input type="text" name="number" placeholder="Enter your tracking number" aria-label="Tracking number" autocomplete="off" spellcheck="false">
+              </div>
+              <div class="track-date" data-pod-date hidden>
+                <label for="home-pod-date">Delivery date</label>
+                <input id="home-pod-date" type="date" name="date">
+              </div>
+              <button class="btn btn--gold" type="submit">
+                Track
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16"/><path d="m14 6 6 6-6 6"/></svg>
+              </button>
+            </form>
+
+            <p class="track-error" data-track-error role="alert" hidden></p>
+
+            <div class="track-hint" data-home-recent hidden></div>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <figure class="hero-photo">
+            <img src="/assets/images/hero-courier.jpg" alt="A courier carrying a parcel to a delivery van" width="1300" height="1950" fetchpriority="high">
+            <figcaption class="hero-photo__badge">
+              <span class="pulse-dot"></span>
+              24M+ deliveries every day
+            </figcaption>
+          </figure>
+
+          <div class="hero-float hero-float--status">
+            <div class="hero-float__head">
+              <span class="badge badge--in-transit">In transit</span>
+              <span>UPS Ground</span>
+            </div>
+            <strong>Arriving Tuesday</strong>
+            <span class="hero-float__num">6280 5916 3827 5069 2846 12</span>
+            <div class="hero-float__bar"><span style="width: 72%"></span></div>
+            <div class="hero-float__foot"><span>Roxbury, MA</span><span>72%</span></div>
+          </div>
+
+          <div class="float-card float-card--delivered">
+            <span class="float-card__icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+            </span>
+            <div>Package delivered<small>Front desk &middot; 2:14 PM</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-band" id="stats">
+      <div class="container stats-band__grid">
+        <div class="stat">
+          <span class="stat__num">220+</span>
+          <span class="stat__label">Countries &amp; territories served</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num">24M+</span>
+          <span class="stat__label">Packages delivered every day</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num">500K+</span>
+          <span class="stat__label">Team members worldwide</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num">99.2%</span>
+          <span class="stat__label">Shipments delivered on time</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--cream" data-home-shipments hidden>
+      <div class="container">
+        <div class="account-main__head">
+          <div>
+            <h2>Welcome back, <span data-home-name>there</span></h2>
+            <p>Your saved shipments, ready when you are.</p>
+          </div>
+          <a class="btn btn--outline-dark btn--sm" href="/my-ups">Open My UPS</a>
+        </div>
+        <div class="saved-list" data-home-shipments-list></div>
+      </div>
+    </section>
+
+    <section class="section" id="ship">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">What we do</span>
+          <h2>Everything it takes to move what&rsquo;s next.</h2>
+          <p>From a single envelope to a global supply chain, the same network keeps it all moving forward.</p>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card" data-reveal>
+            <div class="service-card__media">
+              <img src="/assets/images/service-ship.jpg" alt="Parcels stacked inside a delivery van" loading="lazy" width="900" height="600">
+              <span class="service-card__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m21 8-9-5-9 5v8l9 5 9-5V8Z"/><path d="m3 8 9 5 9-5"/><path d="M12 13v8"/></svg>
+              </span>
+            </div>
+            <div class="service-card__body">
+              <h3>Ship a package</h3>
+              <p>Compare services, create a label and schedule a pickup in minutes.</p>
+              <a class="service-card__link" href="/login">Log in to ship
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path d="m14 6 6 6-6 6"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="service-card" data-reveal>
+            <div class="service-card__media">
+              <img src="/assets/images/service-track.jpg" alt="Warehouse associate scanning a package" loading="lazy" width="900" height="600">
+              <span class="service-card__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+              </span>
+            </div>
+            <div class="service-card__body">
+              <h3>Track &amp; manage</h3>
+              <p>Follow every package and keep your most important deliveries saved to My UPS.</p>
+              <a class="service-card__link" href="/track">Track a package
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path d="m14 6 6 6-6 6"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="service-card" data-reveal>
+            <div class="service-card__media">
+              <img src="/assets/images/service-freight.jpg" alt="Container ship being unloaded by port cranes" loading="lazy" width="900" height="600">
+              <span class="service-card__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
+              </span>
+            </div>
+            <div class="service-card__body">
+              <h3>Freight &amp; logistics</h3>
+              <p>Air, ocean and ground freight connected by one global network.</p>
+              <a class="service-card__link" href="/#solutions">Explore solutions
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path d="m14 6 6 6-6 6"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="service-card" data-reveal>
+            <div class="service-card__media">
+              <img src="/assets/images/service-returns-wide.jpg" alt="Courier collecting a parcel from a doorstep" loading="lazy" width="900" height="600">
+              <span class="service-card__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15.5 6.2L3 16"/><path d="M3 21v-5h5"/></svg>
+              </span>
+            </div>
+            <div class="service-card__body">
+              <h3>Returns &amp; exchanges</h3>
+              <p>Simple, flexible returns that keep customers coming back.</p>
+              <a class="service-card__link" href="/#solutions">See how returns work
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path d="m14 6 6 6-6 6"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--cream" id="solutions">
+      <div class="container split">
+        <figure class="split-photo" data-reveal>
+          <img src="/assets/images/business-team.jpg" alt="Warehouse team preparing pallets for dispatch" loading="lazy" width="1200" height="1800">
+          <div class="split-photo__card">
+            <div class="dash-card__head">
+              <span class="dash-card__title">Network performance</span>
+              <span class="badge badge--delivered">Live</span>
+            </div>
+            <div class="dash-card__stats">
+              <div><strong>99.2%</strong><span>On-time</span></div>
+              <div><strong>1.8 days</strong><span>Avg. transit</span></div>
+            </div>
+          </div>
+          <div class="float-card float-card--split">
+            <span class="float-card__icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+            </span>
+            <div>Shipment delivered<small>2h ahead of schedule</small></div>
+          </div>
+        </figure>
+
+        <div data-reveal>
+          <div class="section-head" style="margin-bottom: 0">
+            <span class="eyebrow">Business solutions</span>
+            <h2>Built for businesses that can&rsquo;t slow down.</h2>
+            <p>
+              Give your team the visibility, flexibility and reach of a global logistics
+              network — with the tools to manage it from one dashboard.
+            </p>
+          </div>
+          <ul class="checklist">
+            <li>
+              <span class="checklist__icon"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+              Real-time visibility across every shipment and service level
+            </li>
+            <li>
+              <span class="checklist__icon"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+              Flexible delivery options that adapt to your customers
+            </li>
+            <li>
+              <span class="checklist__icon"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+              One account to manage labels, tracking and returns
+            </li>
+          </ul>
+          <div class="split__actions">
+            <a class="btn btn--gold" href="/login">Log in to My UPS</a>
+            <button class="btn btn--outline-dark" type="button" data-demo-toast="Sales enquiries are not available in this preview.">Talk to our team</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head section-head--center" data-reveal>
+          <span class="eyebrow">How it works</span>
+          <h2>Three steps to complete visibility.</h2>
+          <p>Set up your account once, then keep every delivery in view from anywhere.</p>
+        </div>
+        <div class="steps">
+          <article class="step" data-reveal>
+            <span class="step__num">01</span>
+            <h3>Log in to your account</h3>
+            <p>One secure login opens tracking, saved shipments and delivery preferences in a single view.</p>
+          </article>
+          <article class="step" data-reveal>
+            <span class="step__num">02</span>
+            <h3>Track and save</h3>
+            <p>Search any tracking number, then save it to My UPS so it is always one tap away.</p>
+          </article>
+          <article class="step" data-reveal>
+            <span class="step__num">03</span>
+            <h3>Stay in the loop</h3>
+            <p>Get clear status updates, delivery estimates and proof of delivery for every package.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote-band">
+      <div class="container quote-band__inner">
+        <div class="quote">
+          <span class="quote__mark" aria-hidden="true">&ldquo;</span>
+          <blockquote>
+            When a package is moving, a promise is on the line. Visibility isn&rsquo;t a feature —
+            it&rsquo;s <span>how trust is built.</span>
+          </blockquote>
+          <div class="quote__author">
+            <span class="quote__avatar">AM</span>
+            <div>
+              <span class="quote__name">Alex Morgan</span>
+              <span class="quote__role">Operations lead, Northwind Retail</span>
+            </div>
+          </div>
+        </div>
+        <div class="quote-band__badge" aria-hidden="true">
+          <div><strong>1.4M</strong><span>shipments tracked monthly</span></div>
+          <div><strong>98%</strong><span>customer satisfaction</span></div>
+          <div><strong>24/7</strong><span>network visibility</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--cream" id="news">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">Newsroom</span>
+          <h2>What&rsquo;s moving in logistics.</h2>
+          <p>Stories from the network, the people and the technology behind every delivery.</p>
+        </div>
+        <div class="news-grid">
+          <article class="news-card" data-reveal>
+            <div class="news-card__art news-card__art--img">
+              <img src="/assets/images/news-network.jpg" alt="Aircraft on the tarmac at sunset" loading="lazy" width="900" height="600">
+              <span class="news-card__tag">Network</span>
+            </div>
+            <div class="news-card__body">
+              <div class="news-card__meta"><span>Network</span><span>&middot;</span><span>Dec 8, 2026</span><span>&middot;</span><span>4 min</span></div>
+              <h3>How smart routing keeps 24 million daily packages moving</h3>
+              <p>A look inside the decision engines that recalculate routes in real time.</p>
+            </div>
+          </article>
+
+          <article class="news-card" data-reveal>
+            <div class="news-card__art news-card__art--img">
+              <img src="/assets/images/news-sustainability-wide.jpg" alt="Electric vehicle connected to a charging station" loading="lazy" width="900" height="600">
+              <span class="news-card__tag">Sustainability</span>
+            </div>
+            <div class="news-card__body">
+              <div class="news-card__meta"><span>Sustainability</span><span>&middot;</span><span>Dec 2, 2026</span><span>&middot;</span><span>3 min</span></div>
+              <h3>Electric fleet milestone: 10,000 zero-emission vehicles</h3>
+              <p>Cleaner last-mile delivery is rolling into more neighborhoods this year.</p>
+            </div>
+          </article>
+
+          <article class="news-card" data-reveal>
+            <div class="news-card__art news-card__art--img">
+              <img src="/assets/images/news-technology.jpg" alt="Warehouse associate using a handheld package scanner" loading="lazy" width="900" height="600">
+              <span class="news-card__tag">Technology</span>
+            </div>
+            <div class="news-card__body">
+              <div class="news-card__meta"><span>Technology</span><span>&middot;</span><span>Nov 24, 2026</span><span>&middot;</span><span>5 min</span></div>
+              <h3>Inside the tracking platform customers rely on</h3>
+              <p>From first scan to proof of delivery, every event is captured in seconds.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <section class="cta-band">
+        <div class="cta-band__inner">
+          <div>
+            <h2>Ready to take control of every delivery?</h2>
+            <p>Log in to track, save and manage shipments in one place.</p>
+          </div>
+          <div class="cta-band__actions">
+            <a class="btn btn--dark btn--lg" href="/login">Log in</a>
+            <a class="btn btn--outline-dark btn--lg" href="/track">Track a package</a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- include:footer -->
+  <script type="module" src="/js/home.js"></script>
+</body>
+</html>

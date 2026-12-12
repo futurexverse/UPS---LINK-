@@ -1,0 +1,70 @@
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<div class="topbar">
+  <div class="container topbar__inner">
+    <div class="topbar__left">
+      <span class="topbar__loc">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.4 3.9 5.6 3.9 9s-1.4 6.6-3.9 9c-2.5-2.4-3.9-5.6-3.9-9S9.5 5.4 12 3Z"/></svg>
+        United States <span class="topbar__sep"></span> English
+      </span>
+    </div>
+    <div class="topbar__right">
+      <a href="/track">Track a package</a>
+      <a href="/#support">Support</a>
+      <span class="topbar__auth" data-auth-topbar></span>
+    </div>
+  </div>
+</div>
+
+<header class="site-header" data-site-header>
+  <div class="container header__inner">
+    <a class="brand" href="/" aria-label="UPS home">
+      <img class="brand__mark" src="/assets/logo.svg" alt="" width="34" height="41">
+      <span class="brand__word">UPS</span>
+    </a>
+
+    <nav class="nav" aria-label="Primary">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="/#ship" data-nav="ship">Ship</a></li>
+        <li><a class="nav__link" href="/track" data-nav="track">Track</a></li>
+        <li><a class="nav__link" href="/#solutions" data-nav="solutions">Solutions</a></li>
+        <li><a class="nav__link" href="/#support" data-nav="support">Support</a></li>
+      </ul>
+    </nav>
+
+    <div class="header__actions">
+      <button class="icon-btn" type="button" data-search-toggle aria-label="Search for a tracking number" aria-expanded="false" aria-controls="header-search">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+      </button>
+
+      <div class="auth-area" data-auth-area>
+        <a class="btn btn--gold btn--sm" href="/login">Log in</a>
+      </div>
+
+      <button class="icon-btn burger" type="button" data-nav-toggle aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <svg class="burger__open" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        <svg class="burger__close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="header-search" id="header-search" data-header-search hidden>
+    <form class="container header-search__form" action="/track" method="get">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+      <input type="text" name="number" placeholder="Enter your tracking number" aria-label="Tracking number" autocomplete="off" spellcheck="false">
+      <button class="btn btn--dark btn--sm" type="submit">Track</button>
+    </form>
+  </div>
+
+  <div class="mobile-menu" id="mobile-menu" data-mobile-menu hidden>
+    <nav class="container mobile-menu__inner" aria-label="Mobile navigation">
+      <a href="/#ship">Ship</a>
+      <a href="/track">Track</a>
+      <a href="/#solutions">Solutions</a>
+      <a href="/#support">Support</a>
+      <div class="mobile-menu__auth" data-auth-mobile>
+        <a class="btn btn--gold btn--block" href="/login">Log in</a>
+      </div>
+    </nav>
+  </div>
+</header>

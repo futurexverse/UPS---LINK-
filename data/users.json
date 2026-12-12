@@ -1,0 +1,17 @@
+[
+  {
+    "id": "6550aba0-8183-46c2-8bf9-fb2bec8caecc",
+    "firstName": "Malakhi",
+    "lastName": "Jordan",
+    "email": "Malakhijordan74@gmail.com",
+    "salt": "ed106b25faa6363e5f823402a90238bb",
+    "passwordHash": "412fdd34bac483a5a6caaed46880035f6d9cbbd799f390ce15a6c389d394edd15a9a9a60900027b244461fcc8744c5ca3653c7d49a107697a2c21d395407425b",
+    "createdAt": "2026-06-11T17:42:20.061Z",
+    "savedShipments": [
+      {
+        "number": "6280591638275069284612",
+        "savedAt": "2026-12-12T12:42:20.060Z"
+      }
+    ]
+  }
+]

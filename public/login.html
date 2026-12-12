@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log in | UPS</title>
+  <meta name="description" content="Log in to your UPS account to track packages and manage deliveries.">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/main.css">
+  <link rel="stylesheet" href="/css/pages.css">
+</head>
+<body data-page="login">
+  <!-- include:header -->
+
+  <main id="main" class="auth-page">
+    <div class="container">
+      <div class="auth-shell">
+        <aside class="auth-brand">
+          <img class="auth-brand__bg" src="/assets/images/auth-courier.jpg" alt="" aria-hidden="true">
+          <a class="auth-brand__logo brand brand--light" href="/" aria-label="UPS home">
+            <img class="brand__mark" src="/assets/logo.svg" alt="" width="34" height="41">
+            <span class="brand__word">UPS</span>
+          </a>
+
+          <div class="auth-brand__body">
+            <span class="auth-kicker">My UPS</span>
+            <h1>One account.<br>Every delivery.</h1>
+            <p class="auth-brand__lead">
+              Log in to see every package on one map, save the shipments you care about
+              and keep delivery details at your fingertips.
+            </p>
+            <ul class="auth-list">
+              <li>
+                <span class="auth-list__icon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                Real-time tracking from first scan to delivery
+              </li>
+              <li>
+                <span class="auth-list__icon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                Save shipments to My UPS for one-tap access
+              </li>
+              <li>
+                <span class="auth-list__icon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                Delivery preferences in one secure place
+              </li>
+            </ul>
+          </div>
+
+          <div class="auth-quote">
+            <p>&ldquo;The best tracking experience is the one you never have to think about. Everything is just there.&rdquo;</p>
+            <footer>Logistics team &middot; Northwind Retail</footer>
+          </div>
+        </aside>
+
+        <section class="auth-panel">
+          <a class="auth-mobile-logo brand" href="/" aria-label="UPS home">
+            <img class="brand__mark" src="/assets/logo.svg" alt="" width="32" height="38">
+            <span class="brand__word">UPS</span>
+          </a>
+
+          <div class="auth-panel__head">
+            <span class="eyebrow">Welcome back</span>
+            <h2>Log in to UPS</h2>
+            <p>Access tracking, saved shipments and delivery preferences.</p>
+          </div>
+
+          <form class="form" data-login-form novalidate>
+            <div class="form-error" data-form-error role="alert" hidden></div>
+
+            <div class="field" data-field="email">
+              <label for="login-email">Email address</label>
+              <input id="login-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+              <p class="field-error" data-field-error></p>
+            </div>
+
+            <div class="field" data-field="password">
+              <div class="form-row">
+                <label for="login-password">Password</label>
+                <button class="link" type="button" data-demo-toast="Password recovery is not available right now. Please contact support.">Forgot password?</button>
+              </div>
+              <div class="input-wrap has-toggle">
+                <input id="login-password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required>
+                <button class="toggle-pw" type="button" data-pw-toggle aria-label="Show password" aria-pressed="false">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+              <p class="field-error" data-field-error></p>
+            </div>
+
+            <div class="form-row">
+              <label class="checkbox">
+                <input type="checkbox" name="remember" checked>
+                Keep me logged in on this device
+              </label>
+            </div>
+
+            <button class="btn btn--gold btn--block btn--lg" type="submit" data-submit>Log in</button>
+          </form>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- include:footer -->
+  <script type="module" src="/js/login.js"></script>
+</body>
+</html>

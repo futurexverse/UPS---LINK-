@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Track a shipment | UPS</title>
+  <meta name="description" content="Track a UPS shipment in real time. Enter a tracking number, reference number or request proof of delivery.">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/main.css">
+  <link rel="stylesheet" href="/css/pages.css">
+</head>
+<body data-page="track">
+  <!-- include:header -->
+
+  <main id="main">
+    <section class="track-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Track a shipment</span>
+        </nav>
+
+        <h1>Track your shipment</h1>
+        <p class="track-hero__lead">
+          Follow every scan from pickup to delivery. Use a tracking number, a reference
+          number, or look up proof of delivery.
+        </p>
+
+        <div class="track-card track-card--page">
+          <div class="track-card__head">
+            <h2>Where is my package?</h2>
+            <p>Tracking updates can take a few moments to appear after each scan.</p>
+          </div>
+
+          <div class="track-tabs" role="tablist" aria-label="Tracking options">
+            <button class="track-tab" type="button" role="tab" id="track-tab-number" aria-selected="true" aria-controls="track-panel" data-track-tab="number">Tracking number</button>
+            <button class="track-tab" type="button" role="tab" id="track-tab-reference" aria-selected="false" aria-controls="track-panel" data-track-tab="reference" tabindex="-1">Reference</button>
+            <button class="track-tab" type="button" role="tab" id="track-tab-pod" aria-selected="false" aria-controls="track-panel" data-track-tab="pod" tabindex="-1">Proof of delivery</button>
+          </div>
+
+          <form class="track-form" id="track-panel" role="tabpanel" aria-labelledby="track-tab-number" data-track-form novalidate>
+            <div class="track-input">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+              <input id="track-number" type="text" name="number" placeholder="Enter your tracking number" aria-label="Tracking number" autocomplete="off" spellcheck="false">
+            </div>
+            <div class="track-date" data-pod-date hidden>
+              <label for="track-date">Delivery date</label>
+              <input id="track-date" type="date" name="date">
+            </div>
+            <button class="btn btn--gold" type="submit">
+              Track
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16"/><path d="m14 6 6 6-6 6"/></svg>
+            </button>
+          </form>
+
+          <p class="track-error" data-track-error role="alert" hidden></p>
+        </div>
+
+        <div class="track-hero__recent" data-track-recent hidden></div>
+      </div>
+    </section>
+
+    <section class="track-page">
+      <div class="container">
+        <div class="track-results" data-track-root aria-busy="false">
+          <div class="empty-card">
+            <span class="empty-card__art">
+              <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 8-9-5-9 5v8l9 5 9-5V8Z"/><path d="m3 8 9 5 9-5"/><path d="M12 13v8"/></svg>
+            </span>
+            <h2>Track any shipment</h2>
+            <p>Enter a tracking number above to see live status, delivery estimates and the full scan history for your package.</p>
+            <p class="empty-card__foot"><a class="link" href="/login">Log in to My UPS</a> to see your saved shipments.</p>
+          </div>
+        </div>
+        <noscript>
+          <p style="margin-top: 20px; text-align: center; color: #72625a;">JavaScript is required for live tracking on this page.</p>
+        </noscript>
+      </div>
+    </section>
+  </main>
+
+  <!-- include:footer -->
+  <script type="module" src="/js/tracking.js"></script>
+</body>
+</html>
